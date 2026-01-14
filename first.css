@@ -1,0 +1,53 @@
+* {
+    box-sizing: border-box;
+}
+body {
+background-color: rgb(137, 137, 207);
+font-family: Arial, Helvetica, sans-serif;
+}
+h1 {
+    color: rgb(11, 11, 139);
+    font-size: 48px;
+}
+h2 {
+    color: rgb(14, 14, 90);
+    font-size: 45px;
+}
+h3 {
+    color: rgb(6, 6, 91);
+    font-size: 42px;
+}
+h4 {
+    color: rgb(11, 11, 81);
+    font-size: 39px;
+}
+h5 {
+    color: rgb(1, 1, 20);
+    font-size: 33px;
+}
+h6 {
+    color: rgb(3, 3, 54);
+    font-size: 20px;
+}
+.circle {
+    background-color: black;
+    width: 200px;
+    height: 200px;
+    margin: 5px;
+}
+.redCircle {
+    background-color: red;
+    border: 4px solid rgb(127, 18, 18);
+    padding: 10px;
+    border-radius: 100%;
+}
+
+.goldCircle {
+    background-color: gold;
+    margin: 20px 5px;
+}
+
+.navyCircle {
+    background-color: navy;
+    margin-left: 120px;
+}
